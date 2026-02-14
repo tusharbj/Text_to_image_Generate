@@ -1,0 +1,11 @@
+install all Python libraries
+messagebox
+filedialog
+PIL
+ImageTk
+torch
+diffusers
+StableDiffusionPipeline
+datetime
+os
+threading
